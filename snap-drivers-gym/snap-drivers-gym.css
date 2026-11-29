@@ -3,3 +3,108 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+body{
+    direction: rtl;
+    list-style-type: none;
+}
+
+@font-face {
+    font-family: iransans_Bold;
+    src: url(../snap-drivers-gym-fonts/IRANSansX_Bold-s.325_ocxrc7rcv.woff2);
+}
+@font-face {
+    font-family: iransans_DemiBold;
+    src: url(../snap-drivers-gym-fonts/IRANSansX_DemiBold-s.1gp9512r820g6.woff2);
+}
+@font-face {
+    font-family: iransans_Light;
+    src: url(../snap-drivers-gym-fonts/IRANSansX_Light-s.0z0_0f275mz4d.woff2);
+}
+@font-face {
+    font-family: iransans_Medium;
+    src: url(../snap-drivers-gym-fonts/IRANSansX_Medium-s.3wgtx-f_-4ogo.woff2);
+}
+@font-face {
+    font-family: iransans_Regular;
+    src: url(../snap-drivers-gym-fonts/IRANSansX_Regular-s.0jc2ivggkhmip.woff2);
+}
+
+/* ************************************************************** */
+/* start header */
+main>img{
+    width: 100%;
+    height: 8vh;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+}
+
+main>header>div.header-wrapper{
+    width: 100%;
+    height: 10.4vh;
+    border: white;
+    border-bottom: 0.1vw solid rgba(0, 0, 0, 0.096);
+    position: absolute;
+    top: 8.1%;
+}
+main>header>div.header-wrapper>ul.logo>img{
+    width: 5.4%;
+    height: 6vh;
+    position: absolute;
+    left: 14.4%;
+    top: 20%;
+}
+main>header>div.header-wrapper>ul.input>input{
+    width: 15.7%;
+    height: 6.8vh;
+    border-radius: 1vw;
+    border: 0.1vw solid rgba(0, 0, 0, 0.1);
+    outline: none;
+    position: absolute;
+    left: 21%;
+    top: 16%;
+    z-index: -1;
+}
+
+main>header>div.header-wrapper>ul.input>input::placeholder{
+    position: relative;
+    right: 13%;
+    font-family: iransans_Regular;
+    font-size: 0.8vw;
+}
+main>header>div.header-wrapper>ul.input>svg{
+    width: 3%;
+    height: 3vh;
+    position: absolute;
+    left: 20.1%;
+    top: 35%;
+    color: #0000007c;
+}
+
+main>header>div.header-wrapper>ul.menu>nav{
+    position: absolute;
+    right: 15%;
+    top: 35%;
+}
+main>header>div.header-wrapper>ul.menu>nav>ul{
+    font-size: 0.9vw;
+}
+main>header>div.header-wrapper>ul.menu>nav>ul>li{
+    display: inline-block;
+    margin-left: 1.3vw;
+    font-family: iransans_DemiBold;
+}
+
+main>header>div.header-wrapper>ul.menu>nav>ul>li>a{
+    text-decoration: none;
+    color: #374151;
+    transition: 0.2s;
+}
+main>header>div.header-wrapper>ul.menu>nav>ul>li>a:hover{
+    color: #0284C7;
+}
+
+/* finish header */
+/* ************************************************************** */
+
