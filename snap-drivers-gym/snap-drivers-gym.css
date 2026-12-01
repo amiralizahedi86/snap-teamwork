@@ -429,17 +429,19 @@ section.gym-drivers-takhfif>div.gym-drivers-takhfif-wrapper>div.bottom-part>div>
     border-radius: 0.3vw;
 }
 
-section.gym-drivers-takhfif>div.gym-drivers-takhfif-wrapper>div.bottom-part>div>h3{
+section.gym-drivers-takhfif>div.gym-drivers-takhfif-wrapper>div.bottom-part>div>h3 {
     font-size: 0.9vw;
     color: #252A3C;
     position: relative;
     top: 8%;
     right: 35%;
 }
-section.gym-drivers-takhfif>div.gym-drivers-takhfif-wrapper>div.bottom-part>div>h3>a{
+
+section.gym-drivers-takhfif>div.gym-drivers-takhfif-wrapper>div.bottom-part>div>h3>a {
     text-decoration: none;
     color: #252A3C;
 }
+
 section.gym-drivers-takhfif>div.gym-drivers-takhfif-wrapper>div.bottom-part>div>p>a {
     font-size: 0.8vw;
     position: absolute;
@@ -461,7 +463,7 @@ section.gym-drivers-takhfif>div.gym-drivers-takhfif-wrapper>div.bottom-part>div>
     text-decoration: none;
 }
 
-section.gym-drivers-takhfif>div.gym-drivers-takhfif-wrapper>div.bottom-part>div>span:nth-of-type(2)>a{
+section.gym-drivers-takhfif>div.gym-drivers-takhfif-wrapper>div.bottom-part>div>span:nth-of-type(2)>a {
     color: #0048D9;
     background: none;
     margin-right: 79%;
@@ -482,26 +484,30 @@ section.amozesh {
     position: relative;
     margin-top: -3%;
 }
-section.amozesh>div.amozesh-wrapper{
+
+section.amozesh>div.amozesh-wrapper {
     width: 80%;
     height: 50vh;
     position: absolute;
     right: 10%;
     top: 9%;
 }
-section.amozesh>div.amozesh-wrapper>div.top-part{
+
+section.amozesh>div.amozesh-wrapper>div.top-part {
     width: 100%;
     height: 6vh;
     position: relative;
     top: 8%;
 }
-section.amozesh>div.amozesh-wrapper>div.top-part>h2{
+
+section.amozesh>div.amozesh-wrapper>div.top-part>h2 {
     font-size: 1vw;
     color: #252A3C;
     position: relative;
     right: 6%;
 }
-section.amozesh>div.amozesh-wrapper>div.top-part>span>a{
+
+section.amozesh>div.amozesh-wrapper>div.top-part>span>a {
     text-decoration: none;
     font-size: 0.9vw;
     color: #397BFF;
@@ -509,7 +515,8 @@ section.amozesh>div.amozesh-wrapper>div.top-part>span>a{
     left: 5%;
     top: 0;
 }
-section.amozesh>div.amozesh-wrapper>div.grid-min{
+
+section.amozesh>div.amozesh-wrapper>div.grid-min {
     width: 21%;
     height: 18vh;
     display: inline-block;
@@ -522,10 +529,12 @@ section.amozesh>div.amozesh-wrapper>div.grid-min{
     transition: 0.4s;
     transition-duration: 0.15s;
 }
-section.amozesh>div.amozesh-wrapper>div.grid-min:hover{
+
+section.amozesh>div.amozesh-wrapper>div.grid-min:hover {
     box-shadow: 2px 2px rgba(0, 0, 0, 0.14);
 }
-section.amozesh>div.amozesh-wrapper>div.grid-min>img{
+
+section.amozesh>div.amozesh-wrapper>div.grid-min>img {
     width: 100%;
     height: 17vh;
     object-fit: cover;
@@ -535,7 +544,8 @@ section.amozesh>div.amozesh-wrapper>div.grid-min>img{
     top: -90%;
     border-radius: 1vw 1vw 0 0;
 }
-section.amozesh>div.amozesh-wrapper>div.grid-min>h3{
+
+section.amozesh>div.amozesh-wrapper>div.grid-min>h3 {
     font-size: 0.9vw;
     color: #252A3C;
     position: absolute;
@@ -543,7 +553,8 @@ section.amozesh>div.amozesh-wrapper>div.grid-min>h3{
     right: 5%;
     line-height: 170%;
 }
-section.amozesh>div.amozesh-wrapper>div.grid-min>span>a{
+
+section.amozesh>div.amozesh-wrapper>div.grid-min>span>a {
     text-decoration: none;
     font-size: 0.8vw;
     color: #686C79;
@@ -551,7 +562,8 @@ section.amozesh>div.amozesh-wrapper>div.grid-min>span>a{
     top: -27%;
     right: 5%;
 }
-section.amozesh>div.amozesh-wrapper>div.grid-min>span:nth-of-type(2)>a{
+
+section.amozesh>div.amozesh-wrapper>div.grid-min>span:nth-of-type(2)>a {
     color: #0048D9;
     text-align: left;
     position: relative;
@@ -564,20 +576,22 @@ section.amozesh>div.amozesh-wrapper>div.grid-min>span:nth-of-type(2)>a{
 /* **************************************************************** */
 
 /* start div double-img */
-div.double-img{
+div.double-img {
     width: 100%;
     height: 30vh;
     position: relative;
     margin-top: -3%;
 }
-div.double-img>div.wrapper{
+
+div.double-img>div.wrapper {
     width: 80%;
     height: 28vh;
     position: absolute;
     right: 10%;
     top: 3%;
 }
-div.double-img>div.wrapper>a>img{
+
+div.double-img>div.wrapper>a>img {
     width: 44%;
     height: 24vh;
     object-fit: cover;
@@ -599,26 +613,30 @@ section.snap-news {
     position: relative;
     top: 80%;
 }
-section.snap-news>div.snap-news-wrapper{
+
+section.snap-news>div.snap-news-wrapper {
     width: 80%;
     height: 50vh;
     position: absolute;
     right: 10%;
     top: 9%;
 }
-section.snap-news>div.snap-news-wrapper>div.top-part{
+
+section.snap-news>div.snap-news-wrapper>div.top-part {
     width: 100%;
     height: 6vh;
     position: relative;
     top: 8%;
 }
-section.snap-news>div.snap-news-wrapper>div.top-part>h2{
+
+section.snap-news>div.snap-news-wrapper>div.top-part>h2 {
     font-size: 1vw;
     color: #252A3C;
     position: relative;
     right: 6%;
 }
-section.snap-news>div.snap-news-wrapper>div.top-part>span>a{
+
+section.snap-news>div.snap-news-wrapper>div.top-part>span>a {
     text-decoration: none;
     font-size: 0.9vw;
     color: #397BFF;
@@ -626,7 +644,8 @@ section.snap-news>div.snap-news-wrapper>div.top-part>span>a{
     left: 5%;
     top: 0;
 }
-section.snap-news>div.snap-news-wrapper>div.grid-min{
+
+section.snap-news>div.snap-news-wrapper>div.grid-min {
     width: 21%;
     height: 18vh;
     display: inline-block;
@@ -639,10 +658,12 @@ section.snap-news>div.snap-news-wrapper>div.grid-min{
     transition: 0.4s;
     transition-duration: 0.15s;
 }
-section.snap-news>div.snap-news-wrapper>div.grid-min:hover{
+
+section.snap-news>div.snap-news-wrapper>div.grid-min:hover {
     box-shadow: 2px 2px rgba(0, 0, 0, 0.14);
 }
-section.snap-news>div.snap-news-wrapper>div.grid-min>img{
+
+section.snap-news>div.snap-news-wrapper>div.grid-min>img {
     width: 100%;
     height: 17vh;
     object-fit: cover;
@@ -652,7 +673,8 @@ section.snap-news>div.snap-news-wrapper>div.grid-min>img{
     top: -90%;
     border-radius: 1vw 1vw 0 0;
 }
-section.snap-news>div.snap-news-wrapper>div.grid-min>h3{
+
+section.snap-news>div.snap-news-wrapper>div.grid-min>h3 {
     font-size: 0.9vw;
     color: #252A3C;
     position: absolute;
@@ -660,7 +682,8 @@ section.snap-news>div.snap-news-wrapper>div.grid-min>h3{
     right: 5%;
     line-height: 170%;
 }
-section.snap-news>div.snap-news-wrapper>div.grid-min>span>a{
+
+section.snap-news>div.snap-news-wrapper>div.grid-min>span>a {
     text-decoration: none;
     font-size: 0.8vw;
     color: #686C79;
@@ -668,7 +691,8 @@ section.snap-news>div.snap-news-wrapper>div.grid-min>span>a{
     top: -27%;
     right: 5%;
 }
-section.snap-news>div.snap-news-wrapper>div.grid-min>span:nth-of-type(2)>a{
+
+section.snap-news>div.snap-news-wrapper>div.grid-min>span:nth-of-type(2)>a {
     color: #0048D9;
     text-align: left;
     position: relative;
@@ -679,3 +703,112 @@ section.snap-news>div.snap-news-wrapper>div.grid-min>span:nth-of-type(2)>a{
 /* finish the snap-news section */
 /* ************************************************************** */
 /* ************************************************************** */
+
+/* start radio-snap section */
+section.radio-snap {
+    width: 100%;
+    height: 80vh;
+    position: relative;
+    top: 80%;
+}
+
+section.radio-snap>div.radio-snap-wrapper {
+    width: 75%;
+    height: 70vh;
+    position: absolute;
+    right: 12.5%;
+    top: 5%;
+}
+
+section.radio-snap>div.radio-snap-wrapper>button:nth-of-type(1) {
+    width: 50%;
+    height: 7vh;
+    /* background: green; */
+    display: inline-block;
+    outline: none;
+    border: none;
+    border-bottom: 0.2vw solid #000;
+    margin-left: -0.5%;
+    position: relative;
+    top: -1.5%;
+}
+section.radio-snap>div.radio-snap-wrapper>button>span:nth-of-type(1){
+    text-align: center;
+    font-size: 0.9vw;
+    font-family: iransans_demibold;
+    color: #252A3C;
+}
+section.radio-snap>div.radio-snap-wrapper>button>span:nth-of-type(1)>img{
+    width: 4.5%;
+    height: 3.5vh;
+    object-fit: cover;
+    position: absolute;
+    right: 41%;
+    top: 25%;
+}
+
+section.radio-snap>div.radio-snap-wrapper>button:nth-of-type(2) {
+    border: none;
+    /* background: yellow; */
+    width: 50%;
+    height: 7vh;
+    outline: none;
+    display: inline-block;
+    /* border-bottom: 0.2vw solid #000; */
+}
+section.radio-snap>div.radio-snap-wrapper>button:nth-of-type(2)>span>svg{
+    color: #686C79;
+}
+section.radio-snap>div.radio-snap-wrapper>div.top-part{
+    width: 100%;
+    height: 8vh;
+    margin-top: -0.6%;
+    padding: 1.5%;
+    position: relative;
+}
+section.radio-snap>div.radio-snap-wrapper>div.top-part>h3{
+    text-align: right;
+    font-size: 1vw;
+    position: absolute;
+    right: 0;
+}
+section.radio-snap>div.radio-snap-wrapper>div.top-part>span{
+    font-size: 0.9vw;
+    position: absolute;
+    left: 1%;
+}
+
+section.radio-snap>div.radio-snap-wrapper>div.flex-item{
+    width: 40%;
+    height: 17vh;
+    border: none;
+    border-bottom: 0.1vw solid rgb(207, 209, 212);
+    position: relative;
+}
+section.radio-snap>div.radio-snap-wrapper>div.flex-item>img{
+    width: 19%;
+    height: 13vh;
+    object-fit: cover;
+    border-radius: 0.5vw;
+    position: relative;
+    right: 3%;
+    top: 11%;
+}
+section.radio-snap>div.radio-snap-wrapper>div.flex-item>h3{
+    font-size: 0.9vw;
+    position: absolute;
+    top: 20%;
+    right: 25%;
+}
+section.radio-snap>div.radio-snap-wrapper>div.flex-item>span{
+    font-size: 0.8vw;
+    position: absolute;
+    top: 40%;
+    right: 30%;   
+}
+section.radio-snap>div.radio-snap-wrapper>div.flex-item>span>svg{
+    position: absolute;
+    top: 50%;
+    left: 110%;
+    color: #0000005f;
+}
