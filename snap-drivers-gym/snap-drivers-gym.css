@@ -2,11 +2,11 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    list-style-type: none;
 }
 
 body {
     direction: rtl;
-    list-style-type: none;
     font-family: iransans_Light;
 }
 
@@ -986,7 +986,7 @@ div.download-update-app>div.download-update-app-wrapper>div.right-part>div.wrapp
     top: 30%;
     right: 30%;
     text-align: right;
-    line-height: 340%;
+    line-height: 390%;
     color: #252A3C;
 }
 div.download-update-app>div.download-update-app-wrapper>div.right-part>div.wrapper>h2{
@@ -995,6 +995,7 @@ div.download-update-app>div.download-update-app-wrapper>div.right-part>div.wrapp
 }
 div.download-update-app>div.download-update-app-wrapper>div.right-part>div.wrapper>p{
     font-family: iransans_Regular;
+    font-size: 1vw;
 }
 div.download-update-app>div.download-update-app-wrapper>div.right-part>div.wrapper>a{
     width: 15%;
@@ -1011,4 +1012,163 @@ div.download-update-app>div.download-update-app-wrapper>div.right-part>div.wrapp
 }
 div.download-update-app>div.download-update-app-wrapper>div.right-part>div.wrapper>a:hover{
     background: #1758DC;
+}
+
+/* finish the  download-update-app section*/
+/* ***************************************************************** */
+/* ***************************************************************** */
+
+
+/* start footer */
+footer{
+    width: 100%;
+    height: 40vh;
+}
+
+footer>div.footer-wrapper{
+    width: 80%;
+    height: 45vh;
+    position: relative;
+    right: 10%;
+    top: 7%;
+}
+footer>div.footer-wrapper>div.left{
+    width: 22%;
+    height: 45vh;
+    position: absolute;
+    left: 0;
+}
+footer>div.footer-wrapper>div.left>h4{
+    text-align: right;
+    font-size: 1.2vw;
+    color: #111827;
+    position: relative;
+    top: 20%;
+}
+footer>div.footer-wrapper>div.left>ul{
+    margin-top: 26%;
+}
+footer>div.footer-wrapper>div.left>ul>li>a{
+    text-decoration: none;
+    color: #374151;
+    list-style-type: none;
+    font-size: 1.1vw;
+    line-height: 220%;
+}
+
+
+
+
+
+
+
+
+footer>div.footer-wrapper>div.center>h4{
+    text-align: right;
+    font-size: 1.2vw;
+    color: #111827;
+    position: relative;
+    top: 20%;
+}
+footer>div.footer-wrapper>div.center>ul{
+    margin-top: 26%;
+}
+footer>div.footer-wrapper>div.center>ul>li>a{
+    text-decoration: none;
+    color: #374151;
+    list-style-type: none;
+    font-size: 1.1vw;
+    line-height: 220%;
+}
+footer>div.footer-wrapper>div.center{
+    width: 22%;
+    height: 45vh;
+    position: absolute;
+    left: 26%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+footer>div.footer-wrapper>div.right>h4{
+    text-align: right;
+    font-size: 1.2vw;
+    color: #111827;
+    position: relative;
+    top: 20%;
+}
+footer>div.footer-wrapper>div.right>ul{
+    margin-top: 26%;
+}
+footer>div.footer-wrapper>div.right>ul>li>a{
+    text-decoration: none;
+    color: #374151;
+    list-style-type: none;
+    font-size: 1.1vw;
+    line-height: 220%;
+}
+footer>div.footer-wrapper>div.right{
+    width: 22%;
+    height: 45vh;
+    position: absolute;
+    left: 52%;
+}
+
+
+
+
+
+footer>div.footer-wrapper>div.right-icon{
+    width: 22%;
+    height: 45vh;
+    position: absolute;
+    right: 0;
+}
+footer>div.footer-wrapper>div.right-icon>img{
+    width: 48%;
+    height: 8vh;
+    object-fit: cover;
+    position: relative;
+    top: 20%;
+}
+footer>div.footer-wrapper>div.right-icon>div.icon{
+    width: 100%;
+    height: 5vh;
+    position: relative;
+    top: 28%;
+}
+footer>div.footer-wrapper>div.right-icon>div.icon>img{
+    width: 10%;
+    height: 3.3vh;
+    object-fit: cover;
+    display: inline-block;
+    margin-left: 10%;
+    position: relative;
+    top: 15%;
+}
+footer>div.footer-wrapper>div.right-icon>div.p-text{
+    width: 100%;
+    height: 10vh;
+    position: relative;
+    top: 35%;
+    color: #A6ADB7;
+    font-size: 1.1vw;
+}
+footer>div.footer-wrapper>div>ul>li>a{
+    transition-duration: 0.15s;
+}
+footer>div.footer-wrapper>div>ul>li>a:hover{
+    color: #0369A1;
 }
