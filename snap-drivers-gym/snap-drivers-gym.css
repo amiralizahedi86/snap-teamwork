@@ -57,7 +57,7 @@ main>header>div.header-wrapper {
     background: #fff;
 }
 
-main>header>div.header-wrapper>ul.logo>img {
+main>header>div.header-wrapper>ul.logo>a>img {
     width: 5.4%;
     height: 6vh;
     position: absolute;
@@ -290,28 +290,30 @@ div.img-wrapper>a>img {
     border-radius: 1vw;
 }
 
-div.img-wrapper>a>svg:nth-of-type(1) {
-    width: 3%;
-    height: 3vh;
+div.img-wrapper>a>svg:nth-of-type(2) {
+    width: 2.7%;
+    height: 5.7vh;
     position: absolute;
     left: 13.5%;
     top: 50%;
     background: #ffffffcc;
-    padding: 1.5%;
+    padding: 0.6%;
     border-radius: 50%;
     transition: 0.3s;
+    text-align: center;
 }
 
-div.img-wrapper>a>svg:nth-of-type(2) {
-    width: 3%;
-    height: 3vh;
+div.img-wrapper>a>svg:nth-of-type(1) {
+    width: 2.7%;
+    height: 5.7vh;
     position: absolute;
     right: 13.5%;
     top: 50%;
     background: #ffffffcc;
-    padding: 1.5%;
+    padding: 0.6%;
     border-radius: 50%;
     transition: 0.3s;
+    text-align: center;
 }
 
 div.img-wrapper>a>svg:hover {
@@ -514,6 +516,7 @@ section.amozesh>div.amozesh-wrapper>div.top-part>span>a {
     position: absolute;
     left: 5%;
     top: 0;
+    font-family: iransans_demibold;
 }
 
 section.amozesh>div.amozesh-wrapper>div.grid-min {
@@ -534,7 +537,7 @@ section.amozesh>div.amozesh-wrapper>div.grid-min:hover {
     box-shadow: 2px 2px rgba(0, 0, 0, 0.14);
 }
 
-section.amozesh>div.amozesh-wrapper>div.grid-min>img {
+section.amozesh>div.amozesh-wrapper>div.grid-min>a>img {
     width: 100%;
     height: 17vh;
     object-fit: cover;
@@ -545,13 +548,14 @@ section.amozesh>div.amozesh-wrapper>div.grid-min>img {
     border-radius: 1vw 1vw 0 0;
 }
 
-section.amozesh>div.amozesh-wrapper>div.grid-min>h3 {
+section.amozesh>div.amozesh-wrapper>div.grid-min>h3>a {
     font-size: 0.9vw;
     color: #252A3C;
     position: absolute;
     top: 17%;
     right: 5%;
     line-height: 170%;
+    text-decoration: none;
 }
 
 section.amozesh>div.amozesh-wrapper>div.grid-min>span>a {
@@ -568,6 +572,7 @@ section.amozesh>div.amozesh-wrapper>div.grid-min>span:nth-of-type(2)>a {
     text-align: left;
     position: relative;
     right: 42%;
+    font-family: iransans_demibold;
 }
 
 
@@ -643,6 +648,7 @@ section.snap-news>div.snap-news-wrapper>div.top-part>span>a {
     position: absolute;
     left: 5%;
     top: 0;
+    font-family: iransans_demibold;
 }
 
 section.snap-news>div.snap-news-wrapper>div.grid-min {
@@ -663,7 +669,7 @@ section.snap-news>div.snap-news-wrapper>div.grid-min:hover {
     box-shadow: 2px 2px rgba(0, 0, 0, 0.14);
 }
 
-section.snap-news>div.snap-news-wrapper>div.grid-min>img {
+section.snap-news>div.snap-news-wrapper>div.grid-min>a>img {
     width: 100%;
     height: 17vh;
     object-fit: cover;
@@ -674,13 +680,14 @@ section.snap-news>div.snap-news-wrapper>div.grid-min>img {
     border-radius: 1vw 1vw 0 0;
 }
 
-section.snap-news>div.snap-news-wrapper>div.grid-min>h3 {
+section.snap-news>div.snap-news-wrapper>div.grid-min>h3>a {
     font-size: 0.9vw;
     color: #252A3C;
     position: absolute;
     top: 17%;
     right: 5%;
     line-height: 170%;
+    text-decoration: none;
 }
 
 section.snap-news>div.snap-news-wrapper>div.grid-min>span>a {
@@ -697,6 +704,7 @@ section.snap-news>div.snap-news-wrapper>div.grid-min>span:nth-of-type(2)>a {
     text-align: left;
     position: relative;
     right: 42%;
+    font-family: iransans_demibold;
 }
 
 
@@ -776,6 +784,8 @@ section.radio-snap>div.radio-snap-wrapper>div.top-part>span{
     font-size: 0.9vw;
     position: absolute;
     left: 1%;
+    color: #397BFF;
+    font-family: iransans_demibold;
 }
 
 section.radio-snap>div.radio-snap-wrapper>div.flex-item{
@@ -889,6 +899,7 @@ section.special-new-user>div.special-new-user-wrapper>div.top-part>span>a {
     position: absolute;
     left: 5%;
     top: 0;
+    font-family: iransans_demibold;
 }
 
 section.special-new-user>div.special-new-user-wrapper>div.grid-min {
@@ -944,6 +955,7 @@ section.special-new-user>div.special-new-user-wrapper>div.grid-min>span:nth-of-t
     text-align: left;
     position: relative;
     right: 42%;
+    font-family: iransans_demibold;
 }
 /* finish the special new user section */
 /* ******************************************************* */
@@ -1149,7 +1161,7 @@ footer>div.footer-wrapper>div.right-icon>div.icon{
     position: relative;
     top: 28%;
 }
-footer>div.footer-wrapper>div.right-icon>div.icon>img{
+footer>div.footer-wrapper>div.right-icon>div.icon>a>img{
     width: 10%;
     height: 3.3vh;
     object-fit: cover;
